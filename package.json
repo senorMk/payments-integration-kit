@@ -1,0 +1,28 @@
+{
+  "name": "payments-integration-kit",
+  "version": "0.1.0",
+  "description": "Provider-agnostic patterns for building reliable payment integrations: idempotency, double-entry ledger, webhook signature verification.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test --import tsx tests/*.test.ts",
+    "example": "tsx examples/charge-flow.ts"
+  },
+  "keywords": [
+    "payments",
+    "fintech",
+    "idempotency",
+    "ledger",
+    "webhooks",
+    "double-entry"
+  ],
+  "author": "Penjani Mkandawire",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
